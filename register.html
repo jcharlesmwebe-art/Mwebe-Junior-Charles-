@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register | MWEBE JUNIOR CHARLES | CodeClass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="logo" href="index.html">&lt;MWEBE JUNIOR CHARLES | CodeClass/&gt;</a>
+    <ul>
+      <li><a class="link" href="index.html">About</a></li>
+      <li><a class="link" href="lessons.html">Lessons</a></li>
+      <li><a class="link active" href="register.html">Register</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Register for a class</h1>
+    <p>Fill in the form and we will email you the start date.</p>
+  </section>
+
+  <section class="card">
+    <form id="signup-form" novalidate>
+      <label for="name">Full name</label>
+      <input type="text" id="name" name="name" placeholder="Your name">
+      <div class="error" id="name-error"></div>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+      <div class="error" id="email-error"></div>
+
+      <label for="course">Course</label>
+      <select id="course" name="course">
+        <option>HTML</option>
+        <option>CSS</option>
+        <option>JavaScript</option>
+        <option>All three languages</option>
+      </select>
+
+      <fieldset>
+        <legend>Your level</legend>
+        <label><input type="radio" name="level" value="Beginner" checked> Beginner</label>
+        <label><input type="radio" name="level" value="Intermediate"> Intermediate</label>
+        <label><input type="radio" name="level" value="Advanced"> Advanced</label>
+      </fieldset>
+
+      <label for="note">What do you want to build?</label>
+      <textarea id="note" name="note" rows="4" maxlength="200"></textarea>
+      <div id="counter">0 / 200 characters</div>
+
+      <p style="margin-top:18px"><button class="btn" type="submit">Register</button></p>
+    </form>
+    <div id="message-box" role="status"></div>
+  </section>
+</main>
+<footer>&copy; 2026 MWEBE JUNIOR CHARLES | CodeClass | BAIT/26D/U/A1794</footer>
+<script src="script.js"></script>
+</body>
+</html>
